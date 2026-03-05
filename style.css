@@ -1,0 +1,74 @@
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+text-align:center;
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+width:350px;
+}
+
+.search-box{
+margin-bottom:20px;
+}
+
+input{
+padding:10px;
+width:200px;
+border-radius:6px;
+border:none;
+}
+
+button{
+padding:10px 15px;
+border:none;
+background:#38bdf8;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+.weather-card{
+margin-top:20px;
+}
+
+.temp{
+font-size:30px;
+font-weight:bold;
+}
+
+.hidden{
+display:none;
+}
+
+.error{
+color:red;
+margin-top:10px;
+}
+body.clear {
+  background: linear-gradient(120deg, #ff7b00, #00f2fe);
+}
+
+body.clouds {
+  background: linear-gradient(120deg, #757f9a, #d7dde8);
+}
+
+body.rain {
+  background: linear-gradient(120deg, #314755, #26a0da);
+}
+
+body.snow {
+  background: linear-gradient(120deg, #577db4, #b6fbff);
+}
+
+body.thunderstorm {
+  background: linear-gradient(120deg, #232526, #414345);
+}
